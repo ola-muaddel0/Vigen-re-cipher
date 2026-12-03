@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vigenère cipher</title>
+    <script src="cipher.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <header>
+        <h1>Vigenère Cipher Algorithm</h1>
+        <nav>
+            <ul>
+                <li><a href="#e-form">encoding</a></li>
+                <li><a href="#d-form">decoding</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="main-container">
+        <div class="letters-table"></div>
+        <div class="processing-container">
+            <h2>Vigenère Encoding</h2>
+            <form action="" class="encoding-form" id="e-form">
+                <label for="keyText">Enter Key Value</label>
+                <input type="text" name="keyText">
+
+                <label for="keyText">Enter The PlainText</label>
+                <input type="text" name="plainText" class="plain-text">
+
+                <button class="encode-btn">Encode</button>
+            </form>
+            <h2>Vigenère Decoding</h2>
+            <form action="" class="decoding-form" id="d-form">
+                <label for="keyText">Enter Key Value</label>
+                <input type="text" name="keyText" class="key-text">
+
+                <label for="keyText">Enter The Decoding Text</label>
+                <input type="text" name="decodingText" class="decoding-text">
+
+                <button class="decode-btn">Decode</button>
+            </form>
+        </div>
+    </div>
+
+
+    </div>
+</body>
+
+</html>
